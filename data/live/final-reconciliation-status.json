@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-08T05:22:37.251Z",
+  "updatedAt": "2026-12-09T02:04:06.958Z",
   "source": "cpbl-official-boxscore-vue",
   "dataStatus": {
     "status": "ok",
     "isCached": false,
     "lookbackDays": 7,
     "includeToday": false,
-    "todayTaipei": "2026-12-08",
+    "todayTaipei": "2026-12-09",
     "targetCount": 0,
     "remainingCount": 0,
-    "lastSuccessfulAt": "2026-12-08T05:22:37.251Z",
+    "lastSuccessfulAt": "2026-12-09T02:04:06.958Z",
     "message": "no unresolved past games"
   },
   "targets": [],
